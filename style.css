@@ -1,0 +1,251 @@
+/* ============================================
+   STUDENT CUSTOMIZATION: start with these colors
+   ============================================ */
+:root{--bg:#0a0a0f;--bg-soft:#131319;--card:#1a1a22;--ink:#f7f7f2;--muted:#b9b9c6;--accent:#ff3b5c;--accent-2:#ffd23f;--accent-3:#3dff8c;--border:rgba(255,255,255,.13);--max:1160px;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;font-family:Inter,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid var(--accent-2);outline-offset:5px}::selection{background:var(--accent);color:white}.container{width:min(var(--max),calc(100% - 56px));margin:auto}.skip-link{position:absolute;top:-100px;left:20px;background:white;color:#111;padding:8px 16px;z-index:1000}.skip-link:focus{top:12px}.reading-progress{position:fixed;top:0;left:0;width:0;height:3px;z-index:100;background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent-3));pointer-events:none}
+.site-header{position:relative;z-index:20;border-bottom:1px solid rgba(255,255,255,.07)}.header-content{height:84px;display:flex;align-items:center;justify-content:space-between}.brand,.footer-brand{font-weight:900;font-size:1.45rem;letter-spacing:-.05em}.brand-mark{color:var(--accent-2);font-size:1.2rem;margin-left:5px}.nav{display:flex;align-items:center;gap:37px}.nav a{font-size:.75rem;font-weight:800;letter-spacing:.13em;color:#dedff0;transition:color .2s}.nav a:hover{color:var(--accent-2)}.menu-toggle{display:none;background:none;color:white;border:0;cursor:pointer;padding:12px}.menu-toggle span{display:block;width:23px;height:2px;margin:5px 0;background:currentColor;transition:transform .25s,opacity .25s}
+.hero{min-height:720px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;padding-top:66px;padding-bottom:100px}.hero-copy{position:relative;z-index:2}.eyebrow,.section-number,.section-suffix{font-size:.72rem;letter-spacing:.16em;font-weight:800}.eyebrow{color:#d4d4ef;display:flex;align-items:center;gap:13px;white-space:nowrap}.status-dot{width:7px;height:7px;background:var(--accent-3);border-radius:50%;box-shadow:0 0 18px var(--accent-3)}.eyebrow-line{width:24px;height:1px;background:var(--border)}.hero h1{font-size:clamp(3.6rem,6.3vw,6.8rem);line-height:1.035;letter-spacing:-.085em;margin:32px 0 25px;font-weight:900}.gradient-text{background:linear-gradient(105deg,var(--accent) 0%,var(--accent-2) 52%,var(--accent-3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-jp{font-size:1.55rem;font-weight:800;margin:0 0 12px}.hero-description{max-width:445px;color:var(--muted);font-size:.94rem;margin:0}.hero-actions{display:flex;align-items:center;gap:28px;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:54px;padding:13px 24px;border-radius:32px;font-weight:800;font-size:.88rem;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--accent-2);color:#14110a;box-shadow:0 10px 32px rgba(255,210,63,.16)}.btn-primary:hover{box-shadow:0 12px 40px rgba(255,210,63,.36)}.btn-link{padding-left:2px;padding-right:2px}.btn-link span{color:var(--accent-2)}
+.hero-visual{height:550px;position:relative;isolation:isolate}.orbit{position:absolute;width:106%;height:62%;border:1px solid rgba(255,59,92,.22);border-radius:50%;left:-5%;top:18%;transform:rotate(-24deg)}.orbit-two{transform:rotate(43deg);border-color:rgba(61,255,140,.16)}.floating-label{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;padding:15px 18px;border:1px solid rgba(255,255,255,.23);background:rgba(22,22,30,.82);box-shadow:0 12px 35px rgba(1,2,21,.26);backdrop-filter:blur(14px);border-radius:18px;font-size:.7rem;letter-spacing:.11em;line-height:1.45}.floating-label strong{font-size:.9rem}.label-icon{font-size:1.8rem;color:var(--accent-2)}.mini-wave{font-size:2rem;color:var(--accent-3)}.label-top{right:0;top:12%;animation:bob 6s ease-in-out infinite}.label-bottom{left:0;bottom:18%;animation:bob 6s ease-in-out -3s infinite}.visual-caption{position:absolute;right:4%;bottom:12%;font-size:.61rem;letter-spacing:.24em;color:#aaaac7}.scroll-cue{position:absolute;bottom:39px;left:0;font-size:.6rem;letter-spacing:.18em;font-weight:800;color:#a9accb;display:flex;align-items:center;gap:14px}.scroll-track{height:1px;width:54px;background:var(--accent-2)}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(13px)}}
+.ticker{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:rgba(255,255,255,.03)}.ticker-inner{padding:14px 0;width:max-content;white-space:nowrap;animation:marquee 32s linear infinite;font-size:.83rem;letter-spacing:.14em;font-weight:900;color:#f1f0e6}.ticker-inner span{padding:0 29px;color:var(--accent-2)}@keyframes marquee{to{transform:translateX(-50%)}}
+.section{padding:120px 0}.section-top{display:flex;align-items:center;gap:25px;color:#aaaecd;margin-bottom:45px}.section-number{color:var(--accent-2)}.section-line{height:1px;background:var(--border);flex:1}.section-heading{margin-bottom:42px}.section-heading h2,.about-title h2{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.16;letter-spacing:-.06em;margin:0}.section-heading p{color:var(--muted);margin:14px 0 0}.about-section{background:linear-gradient(175deg,var(--bg),#121218 100%)}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:90px}.about-title h2{font-size:clamp(2.7rem,5.3vw,5.1rem)}.about-stamp{margin-top:60px;display:flex;align-items:center;justify-content:center;width:130px;height:130px;border:1px solid rgba(255,210,63,.5);border-radius:50%;font-size:.75rem;font-weight:900;letter-spacing:.1em;transform:rotate(-12deg)}.about-stamp span{font-size:2rem;margin-left:7px;color:var(--accent-2)}.about-details{max-width:485px}.lead{font-size:1.45rem;font-weight:800;line-height:1.5;margin:3px 0 20px}.about-details>p:not(.lead){color:var(--muted)}.facts{border-top:1px solid var(--border);margin-top:40px}.facts>div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--border);font-size:.85rem}.fact-label{font-size:.7rem;font-weight:800;letter-spacing:.1em;color:var(--accent-2)}
+.skills-section{background:#111117}.skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.skill-card{position:relative;min-height:250px;padding:29px 24px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);transition:transform .3s,border-color .3s,box-shadow .3s}.skill-card:hover{transform:translateY(-8px);border-color:rgba(255,210,63,.5);box-shadow:0 20px 50px rgba(0,0,0,.16)}.skill-counter{position:absolute;top:25px;right:24px;color:#9b9dbb;font-size:.75rem}.skill-icon{display:grid;place-items:center;width:60px;height:60px;border-radius:18px;font-weight:900;font-size:1.2rem}.skill-card h3{font-size:1.22rem;margin:40px 0 6px}.skill-card p{color:var(--muted);font-size:.8rem;margin:0}
+.works-section{background:var(--bg)}
+.footer{background:#060609;border-top:1px solid var(--border)}.footer-inner{min-height:100px;display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-inner>span,.footer-inner>a:last-child{font-size:.73rem;letter-spacing:.1em;color:#abaac9}.footer-inner>a:last-child:hover{color:var(--accent-2)}
+/* Reveals progressively when JavaScript is available; content stays visible without JS */
+.js-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}.js-ready .reveal.visible{opacity:1;transform:none}
+@media(max-width:950px){.hero{min-height:unset;grid-template-columns:1fr;gap:0;padding-top:65px;padding-bottom:110px}.hero-visual{height:450px;max-width:560px;width:100%;margin:15px auto 0}.hero h1{font-size:clamp(4.1rem,9vw,6.6rem)}.hero-copy{max-width:700px}.about-grid{gap:45px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card{min-height:220px}}
+@media(max-width:700px){.container{width:min(var(--max),calc(100% - 36px))}.header-content{height:70px}.menu-toggle{display:block;position:relative;z-index:30}.nav{display:none;position:absolute;left:0;right:0;top:70px;padding:20px 18px 30px;background:#131319;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:0}.nav.is-open{display:flex}.nav a{padding:13px 10px}.menu-toggle[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.hero{padding-top:50px;padding-bottom:80px}.eyebrow{font-size:.59rem;gap:8px}.hero h1{font-size:clamp(3.3rem,11vw,5.5rem);margin:25px 0}.hero-jp{font-size:1.25rem}.hero-description{font-size:.86rem}.hero-actions{gap:18px}.hero-visual{height:360px}.label-top{right:-1%;top:12%}.label-bottom{left:-1%;bottom:18%}.floating-label{padding:10px 11px;font-size:.55rem}.floating-label strong{font-size:.7rem}.visual-caption{bottom:8%;font-size:.53rem}.scroll-cue{bottom:25px}.section{padding:85px 0}.section-top{gap:12px;margin-bottom:33px}.section-number,.section-suffix{font-size:.59rem}.about-grid{grid-template-columns:1fr;gap:28px}.about-stamp{margin-top:30px;width:100px;height:100px}.facts>div{flex-direction:column;gap:4px;padding:13px 0}.skills-grid{gap:12px}.skill-card{min-height:204px;padding:20px 16px}.skill-card h3{font-size:1.04rem;margin-top:29px}.skill-card p{font-size:.74rem}.skill-icon{width:48px;height:48px;font-size:1rem}.footer-inner{padding:25px 0;min-height:unset;flex-wrap:wrap}.footer-inner>span{order:3;flex-basis:100%}}
+@media(max-width:390px){.eyebrow{letter-spacing:.05em}.hero h1{font-size:3rem}.hero-visual{height:310px}.floating-label{font-size:.49rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js-ready .reveal{opacity:1;transform:none}}
+
+/* ============================================
+   TOKI カスタマイズ（docs/design.md 6章）
+   ============================================ */
+/* トップ：オリジナルのスロット台（上部のランプが赤→黄→緑の順に点灯）とピエロ */
+.lamp-glow{position:absolute;inset:22% 8%;background:radial-gradient(ellipse,rgba(255,210,63,.28),transparent 68%);filter:blur(55px)}
+/* スロット台 */
+.slot-machine{position:absolute;z-index:2;margin:0;color:inherit;text-align:left;cursor:pointer;transition:transform .15s,box-shadow .2s;left:22%;top:10%;width:min(60%,310px);aspect-ratio:4/5;display:flex;flex-direction:column;gap:5%;padding:7% 7% 8%;border-radius:30px 30px 18px 18px;background:linear-gradient(160deg,#2b2b37,#121218 70%);border:1px solid var(--border);box-shadow:inset 0 2px 14px rgba(255,255,255,.07),0 30px 70px rgba(0,0,0,.5)}
+.slot-top{display:flex;justify-content:space-between;gap:10%;padding:6% 9%;background:#0b0b10;border:1px solid var(--border);border-radius:16px}
+.slot-reels{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;padding:5%;background:#0b0b10;border:2px solid rgba(255,210,63,.35);border-radius:14px}
+.reel{display:grid;place-items:center;border-radius:8px;background:linear-gradient(180deg,#8f8d86 0%,#f7f4ea 24%,#f7f4ea 76%,#8f8d86 100%);color:#14110a;font-weight:900;font-size:clamp(1.4rem,3.4vw,2.6rem);line-height:1}
+.reel-seven{color:var(--accent);font-style:italic}
+.reel-bar span{padding:.2em .35em;background:#14110a;color:#f7f4ea;border-radius:4px;font-size:.42em;letter-spacing:.05em}
+.reel-cherry{font-size:clamp(1.1rem,2.8vw,2.1rem)}
+.slot-tray{display:block;height:9%;background:linear-gradient(180deg,#0b0b10,#1d1d26);border:1px solid var(--border);border-radius:10px}
+.slot-lever{position:absolute;right:-6%;top:30%;width:4%;height:28%;background:linear-gradient(90deg,#6f6f78,#cfcfd6,#6f6f78);border-radius:4px;transition:transform .15s ease-out}
+/* 台を押したとき：レバーが下がり、リールが回る（is-pulled・is-spinning は script.js で付け外し） */
+.slot-machine:hover{box-shadow:inset 0 2px 14px rgba(255,255,255,.07),0 30px 70px rgba(0,0,0,.5),0 0 40px rgba(255,210,63,.18)}.slot-machine:active{transform:scale(.98)}
+.slot-machine.is-pulled .slot-lever{transform:translateY(45%)}
+/* 素早く何回もクリックしても、リールの文字に選択の色がつかないようにする */
+.slot-machine{-webkit-user-select:none;user-select:none}
+.reel.is-spinning{filter:blur(1.5px);opacity:.85}
+.slot-knob{position:absolute;left:50%;top:-10px;width:24px;height:24px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--accent) 45%,#9e1a33)}
+/* ピエロ：台の左下から顔をのぞかせて、ゆっくり揺れる */
+.clown{position:absolute;z-index:3;left:3%;bottom:7%;width:min(28%,140px);transform-origin:50% 100%;animation:clown-sway 4s ease-in-out infinite}
+.clown-face{position:relative;display:block;aspect-ratio:1;border-radius:50%;background:#fbf3e6;box-shadow:inset -8px -10px 18px rgba(0,0,0,.18)}
+.clown-face:before,.clown-face:after{content:"";position:absolute;z-index:-1;top:28%;width:36%;aspect-ratio:1;border-radius:50%;background:var(--accent-3)}
+.clown-face:before{left:-16%}.clown-face:after{right:-16%}
+.clown-hat{position:absolute;left:50%;bottom:86%;width:54%;aspect-ratio:3/4;transform:translateX(-50%) rotate(-12deg);background:radial-gradient(var(--hat-dot,var(--accent-2)) 22%,transparent 24%) 0 0/34% 26%,var(--hat,var(--accent));clip-path:polygon(50% 0,100% 100%,0 100%)}
+.clown-eye{position:absolute;top:32%;width:11%;height:15%;border-radius:50%;background:#14110a}
+.clown-eye-l{left:28%}.clown-eye-r{right:28%}
+.clown-nose{position:absolute;left:50%;top:46%;width:22%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0%,var(--accent) 40%,#b0213a)}
+.clown-mouth{position:absolute;left:50%;bottom:13%;width:46%;height:16%;transform:translateX(-50%);border-bottom:4px solid var(--accent);border-radius:0 0 50% 50%}
+@keyframes clown-sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+/* 重なり順をピエロの中だけで完結させる（髪が背景の後ろに隠れないように） */
+.clown{isolation:isolate}
+/* 各コーナーのピエロ：小さくして、コーナーの右上の端からのぞかせる */
+.section>.container{position:relative}
+.clown.clown-mini{left:auto;bottom:auto;right:2%;top:-74px;width:56px}
+.clown-mini .clown-mouth{border-bottom-width:2px}
+/* 小さいピエロはボタン：押すと跳ねる（is-bounce は script.js で付け外し） */
+button.clown-mini{padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.clown.is-bounce{animation:clown-bounce .5s ease-out}
+@keyframes clown-bounce{0%,100%{transform:translateY(0)}35%{transform:translateY(-45%) rotate(-6deg)}65%{transform:translateY(0) scaleY(.9)}80%{transform:translateY(-10%)}}
+.hobby-section .clown-mini{animation-delay:-1s}.skills-section .clown-mini{animation-delay:-2s}.works-section .clown-mini{animation-delay:-3s}
+/* 上のずらしは「揺れ」だけに使う。ジャンプ（押したとき・当たったとき）はすぐ始める */
+.clown.clown-mini.is-bounce,.clown.clown-mini.mini-game-clown-hit{animation-delay:0s}
+/* トップの大きいピエロは、顔の線を太くする */
+.lamp-visual .clown{--clown-line:4px}
+/* 帽子の色はコーナーごとに決める（01 自己紹介は基本の赤） */
+.hobby-section .clown-mini{--hat:var(--accent-2);--hat-dot:var(--accent)}
+.skills-section .clown-mini{--hat:var(--accent-3)}
+.works-section .clown-mini{--hat:#b56bff}
+/* 顔は5種類：にっこり（clown-hello・基本の形）／大笑い／考え中／ウインク／びっくり。ミニゲームで切りかえる */
+/* 大笑い：目を「> <」、口を大きく開ける */
+.clown-laugh .clown-eye{top:30%;width:14%;height:auto;aspect-ratio:1;background:none;border-radius:0;border-top:var(--clown-line,2px) solid #14110a;border-right:var(--clown-line,2px) solid #14110a}
+.clown-laugh .clown-eye-l{transform:rotate(45deg)}.clown-laugh .clown-eye-r{transform:rotate(-135deg)}
+.clown-laugh .clown-mouth{height:22%;border:0;background:#7a1020;border-radius:0 0 50% 50%/0 0 100% 100%}
+/* 考え中：眉を寄せて、口は「へ」の字 */
+.clown-think .clown-eye:before{content:"";position:absolute;left:-40%;top:-55%;width:180%;height:var(--clown-line,2px);background:#14110a}
+.clown-think .clown-eye-l:before{transform:rotate(20deg)}.clown-think .clown-eye-r:before{transform:rotate(-20deg)}
+.clown-think .clown-mouth{bottom:16%;width:36%;height:12%;border-bottom:0;border-top:var(--clown-line,2px) solid var(--accent);border-radius:50% 50% 0 0}
+/* ウインク：右目を閉じた線にする */
+.clown-wink .clown-eye-r{top:38%;width:14%;height:0;border-top:var(--clown-line,2px) solid #14110a;border-radius:0;background:none}
+/* びっくり：目をまんまるにして、口を「O」にする */
+.clown-surprise .clown-eye{top:28%;width:15%;height:auto;aspect-ratio:1}
+.clown-surprise .clown-mouth{bottom:10%;width:20%;height:auto;aspect-ratio:1;border:0;border-radius:50%;background:#7a1020}
+/* トップの名前：赤・黄・緑に光るネオンの枠で囲む */
+.name-frame{display:inline-block;padding:.12em .75em;border:3px solid transparent;border-radius:14px;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent-3)) border-box;box-shadow:0 0 14px rgba(255,59,92,.45),0 0 30px rgba(255,210,63,.22),0 0 46px rgba(61,255,140,.18);text-shadow:0 0 10px rgba(255,255,255,.35)}
+/* ラベルと説明文字の位置（台とピエロに重ならないように調整） */
+.lamp-visual .label-top{left:auto;right:0;top:0}
+.lamp-visual .label-bottom{left:auto;right:0;bottom:2%}
+.lamp-visual .visual-caption{left:3%;right:auto;top:2%;bottom:auto}
+.lamp{--c:var(--accent);position:relative;flex:1;aspect-ratio:1;border-radius:50%;background:#20202a;box-shadow:inset 0 -6px 14px rgba(0,0,0,.6)}
+.lamp:before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0%,var(--c) 45%,var(--c) 100%);box-shadow:0 0 30px var(--c),0 0 70px var(--c);opacity:0;animation:lamp-seq 3.6s ease-in-out infinite}
+.lamp-yellow{--c:var(--accent-2)}.lamp-yellow:before{animation-delay:.4s}
+.lamp-green{--c:var(--accent-3)}.lamp-green:before{animation-delay:.8s}
+@keyframes lamp-seq{0%{opacity:0}8%,55%{opacity:1}65%,100%{opacity:0}}
+
+/* 趣味コーナー：文章が順に現れ、最後にランプが「ペカッ」と光る */
+.hobby-section{background:linear-gradient(180deg,#0f0f15,var(--bg))}
+.hobby-card{max-width:820px;margin:auto;padding:clamp(40px,7vw,80px) clamp(22px,6vw,70px);text-align:center;background:var(--card);border:1px solid var(--border);border-radius:var(--radius)}
+.hobby-line{margin:0 0 18px;color:var(--muted);font-size:clamp(1rem,2.2vw,1.25rem)}
+.hobby-big{color:var(--ink);font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.2;letter-spacing:-.04em;margin-bottom:28px}
+.hobby-answer{color:var(--ink);font-weight:800}.hobby-answer strong{color:var(--accent-2)}
+.hobby-lamp-wrap{position:relative;display:inline-block;margin-top:34px}
+.hobby-lamp{position:relative;display:block;width:110px;height:110px;padding:0;border:0;border-radius:50%;background:#20202a;box-shadow:inset 0 -6px 14px rgba(0,0,0,.6);cursor:pointer;transition:transform .15s,filter .15s}.hobby-lamp:active{transform:scale(.94)}
+.hobby-lamp:before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0%,var(--accent) 45%);box-shadow:0 0 36px var(--accent),0 0 90px var(--accent)}
+.hobby-pop{position:absolute;left:100%;top:-14px;margin-left:6px;font-weight:900;font-size:1.3rem;white-space:nowrap;transform:rotate(12deg);pointer-events:none;background:linear-gradient(90deg,#ff3b3b,#ff9f1c,#ffe14d,#3dff8c,#3da5ff,#b56bff,#ff3b3b);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rainbow 3s linear infinite}
+@keyframes rainbow{to{background-position:-200% 0}}
+/* JavaScriptが動くときだけ、表示に合わせて順番に演出する（JSなしでは最初から光った状態） */
+.js-ready .hobby-card .hobby-line{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js-ready .hobby-card.visible .hobby-line{opacity:1;transform:none}
+.js-ready .hobby-card.visible .hobby-line:nth-child(2){transition-delay:.5s}
+.js-ready .hobby-card.visible .hobby-line:nth-child(3){transition-delay:1s}
+.js-ready .hobby-card .hobby-lamp:before,.js-ready .hobby-card .hobby-pop{opacity:0}
+.js-ready .hobby-card.visible .hobby-lamp:before{animation:peka .5s 1.8s ease-out forwards}
+.js-ready .hobby-card.visible .hobby-pop{animation:peka-pop .5s 1.9s ease-out forwards,rainbow 3s linear infinite}
+@keyframes peka{0%{opacity:0;transform:scale(.7)}60%{opacity:1;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+@keyframes peka-pop{0%{opacity:0;transform:rotate(12deg) scale(.5)}100%{opacity:1;transform:rotate(12deg) scale(1)}}
+
+/* ランプを押したとき：is-on は「一度押したら光ったまま」、is-flash は押した瞬間の演出（script.js で付け外し） */
+.hobby-section .hobby-card .hobby-lamp-wrap.is-on .hobby-lamp:before,.hobby-section .hobby-card .hobby-lamp-wrap.is-on .hobby-pop{opacity:1;animation:none}
+.hobby-section .hobby-card .hobby-lamp-wrap.is-on .hobby-pop{animation:rainbow 3s linear infinite}
+.hobby-section .hobby-card .hobby-lamp-wrap.is-flash .hobby-lamp{filter:brightness(1.5)}
+.hobby-section .hobby-card .hobby-lamp-wrap.is-flash .hobby-lamp:before{animation:flash .6s ease-out}
+.hobby-section .hobby-card .hobby-lamp-wrap.is-flash .hobby-pop{animation:peka-pop .4s ease-out,rainbow 3s linear infinite}
+@keyframes flash{0%{transform:scale(1.2);box-shadow:0 0 60px var(--accent),0 0 140px var(--accent)}100%{transform:scale(1)}}
+
+/* 得意なこと：カード3枚 */
+.skills-grid.is-trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* R-05：アイコンと名前だけなので、カードを低くして空きを減らす */
+.skills-grid.is-trio .skill-card{min-height:unset}.skills-grid.is-trio .skill-card h3{margin:24px 0 0}
+.chess-icon{background:#3a2f12;color:var(--accent-2);font-size:1.7rem}
+.poker-icon{background:#3a1420;color:var(--accent);font-size:1.7rem}
+.shogi-icon{background:#123a22;color:var(--accent-3);font-size:1.4rem}
+/* 画面には出さず、読み上げソフトにだけ伝える文字 */
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+@media(max-width:950px){.slot-machine{width:min(58%,290px)}}
+@media(max-width:700px){.clown.clown-mini{width:40px;top:-56px;right:0}.name-frame{border-radius:10px}.slot-machine{top:13%;border-radius:22px 22px 14px 14px}.slot-top,.slot-reels{border-radius:10px}.slot-knob{width:18px;height:18px;top:-8px}.clown-mouth{border-bottom-width:3px}.hobby-lamp{width:84px;height:84px}.hobby-pop{font-size:1.05rem}}
+@media(max-width:560px){.skills-grid.is-trio{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:390px){.slot-machine{width:54%;left:24%}}
+/* 動きを減らす設定：ランプは光ったまま止め、文章はすぐ表示する */
+@media(prefers-reduced-motion:reduce){.lamp:before{animation:none;opacity:1}.clown{animation:none}.clown.is-bounce{animation:none;filter:drop-shadow(0 0 8px var(--accent-2))}.js-ready .hobby-card .hobby-line{opacity:1;transform:none;transition:none}.js-ready .hobby-card .hobby-lamp:before,.js-ready .hobby-card .hobby-pop{animation:none;opacity:1}}
+
+/* ============================================
+   追加課題：ミニゲーム「7・7・7をねらえ！」（mini-game.js）
+   クラス名の頭に mini-game- をつけて、今のデザインに影響しないようにしています
+   ============================================ */
+/* 遊び方と記録の表示 */
+.mini-game-panel{max-width:445px;margin-top:28px;padding:14px 18px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.03)}
+.mini-game-message{margin:0 0 6px;font-weight:800;font-size:.92rem}
+.mini-game-score{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0;color:var(--muted);font-size:.82rem}
+.mini-game-score strong{color:var(--accent-2);font-size:1rem}
+.mini-game-reset{margin-left:auto;padding:5px 14px;border:1px solid rgba(255,255,255,.4);border-radius:20px;background:none;color:var(--ink);font-size:.78rem;font-weight:800;cursor:pointer}
+.mini-game-reset:hover{background:rgba(255,255,255,.09)}
+.mini-game-reset:disabled{opacity:.4;cursor:default}
+/* 当たり：台が金色に光り、ランプ3つがいっしょに点滅する */
+.slot-machine.mini-game-win{border-color:var(--accent-2);box-shadow:inset 0 2px 14px rgba(255,255,255,.07),0 0 30px rgba(255,210,63,.55),0 0 80px rgba(255,210,63,.35)}
+.slot-machine.mini-game-win .lamp:before{opacity:1;animation:mini-game-blink .3s steps(1) infinite}
+@keyframes mini-game-blink{50%{opacity:.15}}
+/* 当たり：選ばれたピエロがジャンプして光る */
+.clown.mini-game-clown-hit{filter:drop-shadow(0 0 8px var(--accent-2)) drop-shadow(0 0 18px var(--accent-2));animation:mini-game-jump .45s ease-out 3}
+@keyframes mini-game-jump{0%,100%{transform:translateY(0)}40%{transform:translateY(-35%) rotate(-8deg)}}
+/* 動きを減らす設定：点滅・ジャンプはせず、光るだけ */
+@media(prefers-reduced-motion:reduce){.slot-machine.mini-game-win .lamp:before{animation:none;opacity:1}.clown.mini-game-clown-hit{animation:none}}
+
+/* ============================================
+   追加課題2：ポーカー「役チェック」（mini-game-poker.js）
+   クラス名の頭に mini-game-poker- をつけて、今のデザインに影響しないようにしています
+   ============================================ */
+.mini-game-poker-open{margin-top:16px;padding:6px 14px;border:1px solid rgba(255,255,255,.4);border-radius:20px;background:none;color:var(--ink);font-size:.78rem;font-weight:800;cursor:pointer}
+.mini-game-poker-open:hover,.mini-game-poker-open[aria-expanded=true]{background:rgba(255,59,92,.18);border-color:var(--accent)}
+.mini-game-poker{margin-top:22px;padding:24px clamp(14px,3vw,28px);background:var(--card);border:1px solid rgba(255,59,92,.45);border-radius:var(--radius)}
+.mini-game-poker[hidden]{display:none}
+.mini-game-poker-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin-bottom:18px}
+.mini-game-poker-title{margin:0;font-size:1.15rem}
+.mini-game-poker-help{margin:0;color:var(--muted);font-size:.85rem}
+/* 手札：5枚を1列に並べる */
+.mini-game-poker-hand{display:flex;justify-content:center;gap:clamp(6px,1.6vw,14px);min-height:130px;padding-top:14px}
+.mini-game-poker-card{position:relative;flex:0 1 92px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;border:2px solid transparent;border-radius:10px;background:#f7f4ea;color:#14110a;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35);transition:transform .15s,border-color .15s}
+.mini-game-poker-card.is-red{color:var(--accent)}
+.mini-game-poker-rank{font-size:clamp(1.1rem,3vw,1.7rem);line-height:1}
+.mini-game-poker-suit{font-size:clamp(1.2rem,3.4vw,2rem);line-height:1}
+.mini-game-poker-card:disabled{cursor:default}
+/* 交換するカードとして選んだとき：少し上げて、黄色の枠と「交換」の札をつける */
+.mini-game-poker-card[aria-pressed=true]{transform:translateY(-12px);border-color:var(--accent-2)}
+.mini-game-poker-card[aria-pressed=true]:after{content:"交換";position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:1px 7px;border-radius:8px;background:var(--accent-2);color:#14110a;font-size:.65rem}
+/* 配るときの動き */
+.mini-game-poker-card.is-dealt{animation:mini-game-poker-deal .3s ease-out backwards}
+@keyframes mini-game-poker-deal{from{opacity:0;transform:translateY(-20px) rotate(-6deg)}}
+.mini-game-poker-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+.mini-game-poker-button{min-width:120px;padding:9px 20px;border:1px solid rgba(255,255,255,.45);border-radius:24px;background:none;color:var(--ink);font-weight:800;font-size:.88rem;cursor:pointer}
+.mini-game-poker-button.is-primary{background:var(--accent-2);border-color:var(--accent-2);color:#14110a}
+.mini-game-poker-button:disabled{opacity:.35;cursor:default}
+.mini-game-poker-result{min-height:1.8em;margin:16px 0 0;text-align:center;font-size:1.25rem;font-weight:900;color:var(--accent-2)}
+.mini-game-poker-result.is-strong{text-shadow:0 0 14px rgba(255,210,63,.7)}
+/* お題チャレンジ：お題とクリア回数の表示 */
+.mini-game-poker-mission{margin:0 0 6px;padding:10px 14px;border:1px dashed rgba(255,210,63,.55);border-radius:12px;text-align:center;font-weight:800;font-size:.95rem}
+.mini-game-poker-mission[hidden]{display:none}
+.mini-game-poker-mission strong{color:var(--accent-2)}
+.mini-game-poker-button.is-challenge{border-color:var(--accent-3);color:var(--accent-3)}
+@media(max-width:560px){.mini-game-poker-hand{min-height:96px}.mini-game-poker-card{border-radius:7px}.mini-game-poker-card[aria-pressed=true]{transform:translateY(-8px)}}
+/* 動きを減らす設定：配るときの動きをなくす */
+@media(prefers-reduced-motion:reduce){.mini-game-poker-card.is-dealt{animation:none}.mini-game-poker-card{transition:none}}
+
+/* ============================================
+   追加課題4：チェス「駒の動きクイズ」（mini-game-chess.js）
+   クラス名の頭に mini-game-chess- をつけて、今のデザインに影響しないようにしています
+   ============================================ */
+.mini-game-chess-open{margin-top:16px;padding:6px 14px;border:1px solid rgba(255,255,255,.4);border-radius:20px;background:none;color:var(--ink);font-size:.78rem;font-weight:800;cursor:pointer}
+.mini-game-chess-open:hover,.mini-game-chess-open[aria-expanded=true]{background:rgba(61,255,140,.15);border-color:var(--accent-3)}
+.mini-game-chess{margin-top:22px;padding:24px clamp(14px,3vw,28px);background:var(--card);border:1px solid rgba(61,255,140,.45);border-radius:var(--radius)}
+.mini-game-chess[hidden]{display:none}
+.mini-game-chess-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin-bottom:14px}
+.mini-game-chess-title{margin:0;font-size:1.15rem}
+.mini-game-chess-help{margin:0;color:var(--muted);font-size:.85rem}
+.mini-game-chess-question{margin:0 0 14px;text-align:center;font-weight:800}
+.mini-game-chess-question strong{color:var(--accent-3)}
+.mini-game-chess-count{margin-right:6px;color:var(--muted);font-size:.85rem}
+/* 盤：左に段の数字、下に列のアルファベット */
+.mini-game-chess-board{display:grid;grid-template-columns:1.4em repeat(5,minmax(0,1fr));width:min(100%,360px);margin:auto;gap:0}
+.mini-game-chess-label{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.8rem;font-weight:800;line-height:1.8}
+.mini-game-chess-square{position:relative;aspect-ratio:1;padding:0;border:0;border-radius:0;font-size:clamp(1.6rem,8vw,2.6rem);line-height:1;color:#14110a;cursor:pointer}
+.mini-game-chess-square.is-light{background:#e8e1cf}
+.mini-game-chess-square.is-dark{background:#8a7d68}
+.mini-game-chess-square:disabled{cursor:default}
+.mini-game-chess-square:focus-visible{outline-offset:-3px;z-index:1}
+.mini-game-chess-square.is-piece{color:#14110a;text-shadow:0 0 1px #fff}
+/* 選んだマス：黄色の丸 */
+.mini-game-chess-square:after{content:"";position:absolute;inset:30%;border-radius:50%;pointer-events:none}
+.mini-game-chess-square.is-chosen:after{background:var(--accent-2);box-shadow:0 0 12px var(--accent-2)}
+/* こたえ合わせ：正解＝緑、見落とし＝黄の点線、まちがい＝赤の× */
+.mini-game-chess-square.is-hit:after{background:var(--accent-3);box-shadow:0 0 12px var(--accent-3)}
+.mini-game-chess-square.is-missed:after{border:3px dashed #b88a00;background:rgba(255,210,63,.35)}
+.mini-game-chess-square.is-wrong:after{content:"×";inset:0;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:.9em;font-weight:900;border-radius:0}
+.mini-game-chess-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:12px 0 0;font-size:.8rem;font-weight:800}
+.mini-game-chess-legend[hidden]{display:none}
+.mini-game-chess-legend span:before{content:"●";margin-right:4px}
+.mini-game-chess-legend .is-hit:before{color:var(--accent-3)}
+.mini-game-chess-legend .is-missed:before{color:var(--accent-2)}
+.mini-game-chess-legend .is-wrong:before{content:"×";color:var(--accent)}
+.mini-game-chess-result{min-height:1.8em;margin:12px 0 0;text-align:center;font-size:1.05rem;font-weight:900;color:var(--accent-2)}
+.mini-game-chess-result.is-correct{color:var(--accent-3);text-shadow:0 0 14px rgba(61,255,140,.6)}
+.mini-game-chess-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px}
+.mini-game-chess-button{min-width:120px;padding:9px 20px;border:1px solid rgba(255,255,255,.45);border-radius:24px;background:none;color:var(--ink);font-weight:800;font-size:.88rem;cursor:pointer}
+.mini-game-chess-button.is-primary{background:var(--accent-3);border-color:var(--accent-3);color:#14110a}
+.mini-game-chess-button:disabled{opacity:.35;cursor:default}
+@media(max-width:560px){.mini-game-chess-button{min-width:0;flex:1 1 30%;padding:9px 10px}}
+/* 動きを減らす設定：光る動きを止める */
+@media(prefers-reduced-motion:reduce){.mini-game-chess-square:after,.mini-game-chess-result.is-correct{box-shadow:none;text-shadow:none}}
