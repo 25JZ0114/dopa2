@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="トキのポートフォリオ。一瞬のひと時を。">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>トキ | Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="mini-game.js" defer></script>
+  <script src="mini-game-poker.js" defer></script>
+  <script src="mini-game-chess.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+<header class="site-header" id="top">
+  <div class="container header-content">
+    <a class="brand" href="#top" aria-label="ポートフォリオの先頭へ">トキ<span class="brand-mark">✦</span></a>
+    <nav class="nav" id="primary-nav" aria-label="メインナビゲーション">
+      <a href="#about">ABOUT</a><a href="#hobby">HOBBY</a><a href="#skills">SKILLS</a><a href="#works">WORKS</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="status-dot"></span> TOKI <span class="eyebrow-line"></span> PORTFOLIO 2026</p>
+      <h1 id="hero-title">一瞬の<br><span class="gradient-text">ひと時</span>を</h1>
+      <p class="hero-jp"><span class="name-frame">トキ</span></p>
+      <p class="hero-description">誰よりもフットワークが軽いのが自慢です。</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#hobby">趣味を見る <span aria-hidden="true">↓</span></a><a class="btn btn-link" href="#about">私について <span aria-hidden="true">↓</span></a></div>
+      <!-- 追加課題：ミニゲーム「7・7・7をねらえ！」の遊び方と記録（mini-game.js） -->
+      <div class="mini-game-panel" role="group" aria-label="ミニゲーム 7・7・7をねらえ！">
+        <p class="mini-game-message" id="mini-game-message" aria-live="polite">🎰 台を押して 7・7・7 をねらおう！</p>
+        <p class="mini-game-score"><span>回した回数：<strong id="mini-game-spins">0</strong></span><span>当たり：<strong id="mini-game-hits">0</strong></span><button class="mini-game-reset" id="mini-game-reset" type="button">リセット</button></p>
+      </div>
+    </div>
+    <!-- オリジナルのイラスト：スロット台（上部のランプが順番に点灯）と、台の横からのぞくピエロ。CSSで描画 -->
+    <!-- 台はボタン：押すとレバーが下がり、リールが回って止まる（script.js の 6.） -->
+    <div class="hero-visual lamp-visual">
+      <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+      <div class="lamp-glow" aria-hidden="true"></div>
+      <button class="slot-machine" type="button" aria-label="スロット台のリールを回す（音が鳴ります）">
+        <span class="slot-top" aria-hidden="true"><span class="lamp lamp-red"></span><span class="lamp lamp-yellow"></span><span class="lamp lamp-green"></span></span>
+        <span class="slot-reels" aria-hidden="true"><span class="reel reel-seven">7</span><span class="reel reel-bar"><span>BAR</span></span><span class="reel reel-cherry">🍒</span></span>
+        <span class="slot-tray" aria-hidden="true"></span>
+        <span class="slot-lever" aria-hidden="true"><span class="slot-knob"></span></span>
+      </button>
+      <span class="visually-hidden" id="slot-status" aria-live="polite"></span>
+      <div class="clown clown-hello" aria-hidden="true">
+        <span class="clown-hat"></span>
+        <span class="clown-face"><span class="clown-eye clown-eye-l"></span><span class="clown-eye clown-eye-r"></span><span class="clown-nose"></span><span class="clown-mouth"></span></span>
+      </div>
+      <div class="visual-caption" aria-hidden="true">LIGHT × MOMENT × TOKI</div>
+      <div class="floating-label label-top" aria-hidden="true"><span class="label-icon">✦</span><span>ONE<br><strong>MOMENT</strong></span></div>
+      <div class="floating-label label-bottom" aria-hidden="true"><span class="mini-wave">◎</span><span>LIGHT<br><strong>FOOTWORK</strong></span></div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span class="scroll-track"></span> SCROLL TO EXPLORE</div>
+  </section>
+  <div class="ticker" aria-hidden="true"><div class="ticker-inner">ONE MOMENT <span>✦</span> ひと時を <span>✦</span> LIGHT FOOTWORK <span>✦</span> ONE MOMENT <span>✦</span> ひと時を <span>✦</span> LIGHT FOOTWORK <span>✦</span></div></div>
+  <section class="section about-section" id="about" aria-labelledby="about-heading"><div class="container">
+    <!-- 各コーナーのピエロ（右上の端からのぞく。押すと跳ねる：script.js の 7.） -->
+    <button class="clown clown-mini clown-hello" type="button" aria-label="ピエロを跳ねさせる（音が鳴ります）"><span class="clown-hat" aria-hidden="true"></span><span class="clown-face" aria-hidden="true"><span class="clown-eye clown-eye-l"></span><span class="clown-eye clown-eye-r"></span><span class="clown-nose"></span><span class="clown-mouth"></span></span></button>
+    <div class="section-top reveal"><span class="section-number">01 / ABOUT</span><span class="section-line"></span><span class="section-suffix">WHO I AM</span></div>
+    <div class="about-grid"><div class="about-title reveal"><h2 id="about-heading">Hello,<br><span class="gradient-text">I'm トキ.</span></h2><div class="about-stamp" aria-hidden="true">HELLO! <span>✦</span></div></div><div class="about-details reveal"><p class="lead">誰よりも、<br>フットワーク軽く。</p><p>自己紹介は準備中です。</p><div class="facts"><div><span class="fact-label">HOBBY</span><span>ジャグラー</span></div><div><span class="fact-label">MY STRENGTH</span><span>フットワークの軽さ</span></div><div><span class="fact-label">GOOD AT</span><span>チェス・ポーカー・将棋</span></div></div></div></div>
+  </div></section>
+  <!-- 趣味コーナー：文章が表示されたあと、最後にランプが「ペカッ」と光る -->
+  <section class="section hobby-section" id="hobby" aria-labelledby="hobby-heading"><div class="container">
+    <!-- 各コーナーのピエロ（右上の端からのぞく。押すと跳ねる：script.js の 7.） -->
+    <button class="clown clown-mini clown-hello" type="button" aria-label="ピエロを跳ねさせる（音が鳴ります）"><span class="clown-hat" aria-hidden="true"></span><span class="clown-face" aria-hidden="true"><span class="clown-eye clown-eye-l"></span><span class="clown-eye clown-eye-r"></span><span class="clown-nose"></span><span class="clown-mouth"></span></span></button>
+    <div class="section-top reveal"><span class="section-number">02 / HOBBY</span><span class="section-line"></span><span class="section-suffix">WHAT I LOVE</span></div>
+    <div class="hobby-card reveal">
+      <h2 id="hobby-heading" class="hobby-line hobby-big">光る。それだけ。</h2>
+      <p class="hobby-line">でも、その「それだけ」に、毎回心が動く。</p>
+      <p class="hobby-line hobby-answer">── 私の趣味は、<strong>ジャグラー</strong>です。</p>
+      <!-- ランプはボタン：押すと光って音が鳴る（script.js の 5.） -->
+      <div class="hobby-lamp-wrap"><button class="hobby-lamp" type="button" aria-label="ランプを光らせる（音が鳴ります）"></button><span class="hobby-pop" aria-hidden="true">ペカッ</span></div>
+    </div>
+  </div></section>
+  <section class="section skills-section" id="skills" aria-labelledby="skills-heading"><div class="container">
+    <!-- 各コーナーのピエロ（右上の端からのぞく。押すと跳ねる：script.js の 7.） -->
+    <button class="clown clown-mini clown-hello" type="button" aria-label="ピエロを跳ねさせる（音が鳴ります）"><span class="clown-hat" aria-hidden="true"></span><span class="clown-face" aria-hidden="true"><span class="clown-eye clown-eye-l"></span><span class="clown-eye clown-eye-r"></span><span class="clown-nose"></span><span class="clown-mouth"></span></span></button>
+    <div class="section-top reveal"><span class="section-number">03 / SKILLS</span><span class="section-line"></span><span class="section-suffix">WHAT I'M GOOD AT</span></div>
+    <div class="section-heading reveal"><h2 id="skills-heading">得意な<span class="gradient-text">こと</span></h2></div>
+    <div class="skills-grid is-trio"><article class="skill-card reveal"><span class="skill-icon chess-icon" aria-hidden="true">♞</span><span class="skill-counter">01</span><h3>チェス</h3><button class="mini-game-chess-open" type="button" aria-expanded="false" aria-controls="mini-game-chess">遊ぶ <span aria-hidden="true">▶</span></button></article><article class="skill-card reveal"><span class="skill-icon poker-icon" aria-hidden="true">♠</span><span class="skill-counter">02</span><h3>ポーカー</h3><button class="mini-game-poker-open" type="button" aria-expanded="false" aria-controls="mini-game-poker">遊ぶ <span aria-hidden="true">▶</span></button></article><article class="skill-card reveal"><span class="skill-icon shogi-icon" aria-hidden="true">将</span><span class="skill-counter">03</span><h3>将棋</h3></article></div>
+    <!-- 追加課題2：ポーカー「役チェック」（mini-game-poker.js）。[遊ぶ]で開く -->
+    <div class="mini-game-poker" id="mini-game-poker" hidden>
+      <div class="mini-game-poker-head"><h3 class="mini-game-poker-title">♠ ポーカー 役チェック</h3><p class="mini-game-poker-help" id="mini-game-poker-help">［配る］か［お題チャレンジ］を押してスタート！</p></div>
+      <p class="mini-game-poker-mission" id="mini-game-poker-mission" hidden></p>
+      <div class="mini-game-poker-hand" id="mini-game-poker-hand" role="group" aria-label="手札（5枚）"></div>
+      <div class="mini-game-poker-actions"><button class="mini-game-poker-button is-primary" id="mini-game-poker-deal" type="button">配る</button><button class="mini-game-poker-button" id="mini-game-poker-draw" type="button" disabled>交換する</button><button class="mini-game-poker-button is-challenge" id="mini-game-poker-challenge" type="button">お題チャレンジ</button></div>
+      <p class="mini-game-poker-result" id="mini-game-poker-result" aria-live="polite"></p>
+    </div>
+    <!-- 追加課題4：チェス「駒の動きクイズ」（mini-game-chess.js）。[遊ぶ]で開く -->
+    <div class="mini-game-chess" id="mini-game-chess" hidden>
+      <div class="mini-game-chess-head"><h3 class="mini-game-chess-title">♞ 駒の動きクイズ</h3><p class="mini-game-chess-help">駒が1手で動けるマスを、全部押して当てよう！</p></div>
+      <p class="mini-game-chess-question" id="mini-game-chess-question">［スタート］を押すと、5問出ます</p>
+      <div class="mini-game-chess-board" id="mini-game-chess-board" role="group" aria-label="チェス盤（a〜e列・1〜5段）"></div>
+      <p class="mini-game-chess-legend" id="mini-game-chess-legend" hidden><span class="is-hit">正解</span><span class="is-missed">見落とし</span><span class="is-wrong">まちがい</span></p>
+      <p class="mini-game-chess-result" id="mini-game-chess-result" aria-live="polite"></p>
+      <div class="mini-game-chess-actions"><button class="mini-game-chess-button is-primary" id="mini-game-chess-start" type="button">スタート</button><button class="mini-game-chess-button" id="mini-game-chess-check" type="button" disabled>こたえ合わせ</button><button class="mini-game-chess-button" id="mini-game-chess-next" type="button" disabled>次の問題</button></div>
+    </div>
+  </div></section>
+  <section class="section works-section" id="works" aria-labelledby="works-heading"><div class="container">
+    <!-- 各コーナーのピエロ（右上の端からのぞく。押すと跳ねる：script.js の 7.） -->
+    <button class="clown clown-mini clown-hello" type="button" aria-label="ピエロを跳ねさせる（音が鳴ります）"><span class="clown-hat" aria-hidden="true"></span><span class="clown-face" aria-hidden="true"><span class="clown-eye clown-eye-l"></span><span class="clown-eye clown-eye-r"></span><span class="clown-nose"></span><span class="clown-mouth"></span></span></button>
+    <div class="section-top reveal"><span class="section-number">04 / WORKS</span><span class="section-line"></span><span class="section-suffix">PROJECTS</span></div>
+    <div class="section-heading reveal"><h2 id="works-heading">Coming <span class="gradient-text">soon.</span></h2><p>制作実績は準備中です。</p></div>
+  </div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a href="#top" class="footer-brand">トキ ✦</a><span>© <span id="year">2026</span> トキ</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
